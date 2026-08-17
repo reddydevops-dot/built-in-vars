@@ -1,0 +1,20 @@
+name: GitHub Built-in-vars Demo
+
+on:
+  push:
+    branches:
+      - dev
+
+jobs:
+  context-demo:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Display GitHub Context
+        run: |
+          echo "Workflow Name : ${{ github.workflow }}" # WF Name
+          echo "Triggered By  : ${{ github.actor }}" # it will show who is triggering your WF
+          echo "Repository    : ${{ github.repository }}" # It will show repository name
+          echo "Branch/Ref    : ${{ github.ref }}" # Branch or a tag reference
+          echo "Commit SHA    : ${{ github.sha }}" # It shows commit ID 

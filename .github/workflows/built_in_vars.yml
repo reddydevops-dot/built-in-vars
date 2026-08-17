@@ -24,7 +24,7 @@ jobs:
         run: echo "Deploying to PRODUCTION"
 
       - name: Deploy to Development
-        if: github.ref == 'refs/heads/dev'
+        if: github.ref == 'refs/heads/dev' || github.ref == 'refs/heads/main'
         run: echo "Deploying to DEVELOPMENT"
 #jobs:
   context-demo:

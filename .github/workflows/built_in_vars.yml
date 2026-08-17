@@ -3,7 +3,7 @@ name: GitHub Built-in-vars Demo
 on:
   push:
     branches:
-      - dev
+      - main
 
 jobs:
   context-demo:
